@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rideau, a night train app where the phone is your window</title>
+<meta name="description" content="Android app design concept for an invented night train from Paris to Venice. Pull the blind down and the phone goes to sleep; it goes up by itself before your stop.">
+<meta property="og:title" content="Rideau, a night train app where the phone is your window">
+<meta property="og:description" content="Pull the blind down and the phone goes to sleep. It goes up by itself before your stop.">
+<meta property="og:image" content="https://servicecentrnational003-afk.github.io/rideau-concept/promo/cover.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b3d29">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700&family=Sofia+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<main>
+<section class="trip" id="trip" data-state="dusk" aria-label="Try the blind">
+  <div class="sky" aria-hidden="true"><i class="dusk"></i><i class="night"></i><i class="morning"></i></div>
+  <div class="words">
+    <h1>Rideau</h1>
+    <p class="lead">An Android app for a night train from Paris to Venice. The phone is your compartment window.</p>
+    <p class="now" id="now" role="status">Pull the blind down by its strap.</p>
+    <p class="acts"><button type="button" id="pull">Pull the blind</button><a href="#film">Watch the whole trip</a></p>
+  </div>
+  <div class="phone" id="phone">
+    <div class="glass">
+      <div class="scene evening"><img class="land burgundy" src="img/burgundy.webp" alt=""><img class="full" src="img/3txt.webp" alt=""></div>
+      <div class="scene dawn"><img class="land lagoon" src="img/lagoon.webp" alt=""><img class="full" src="img/6txt.webp" alt=""></div>
+      <img class="blind" id="blind" src="img/blind.webp" alt="" draggable="false">
+      <img class="full over evening" src="img/3ui.webp" alt="The app at 20:02: sunset over Burgundy behind a brass window frame, with the speed, the route and a button that pulls the blind" draggable="false">
+      <img class="full over dawn" src="img/6ui.webp" alt="" draggable="false">
+      <i class="hush"></i>
+      <img class="full low" src="img/6low.webp" alt="" draggable="false">
+      <img class="full asleep" src="img/5ui.webp" alt="" draggable="false">
+      <input type="range" id="grip" min="0" max="100" value="0" aria-label="Blind, 0 is up and 100 is down">
+    </div>
+  </div>
+</section>
+
+<section class="film" id="film">
+  <div class="screen"><video id="video" controls playsinline preload="none" poster="promo/poster.jpg" width="1080" height="1920" src="promo/rideau-app-demo.mp4"></video></div>
+  <div class="steps">
+    <h2>Twelve hours in forty seconds</h2>
+    <p>The film has no sound. Pick a moment to start from.</p>
+    <ol>
+      <li><button type="button" data-at="2.2"><b>12:40</b><span>Swipe along the train. Each window has the light of its own night.</span></button></li>
+      <li><button type="button" data-at="6.7"><b>12:41</b><span>Step back to the platform. A lit window is free, a drawn blind is taken.</span></button></li>
+      <li><button type="button" data-at="11.4"><b>20:02</b><span>On board, the view follows the route and the evening gets dark.</span></button></li>
+      <li><button type="button" data-at="16.6"><b>22:58</b><span>Pull the blind and the screen goes almost black.</span></button></li>
+      <li><button type="button" data-at="22.4"><b>02:10</b><span>The lock screen shows how far the train has come.</span></button></li>
+      <li><button type="button" data-at="25.6"><b>02:40</b><span>The border crosses the window. Gute Nacht becomes Buonanotte and the ticket gets a stamp.</span></button></li>
+      <li><button type="button" data-at="31.2"><b>07:04</b><span>The blind goes up twenty minutes before the lagoon.</span></button></li>
+      <li><button type="button" data-at="35"><b>07:24</b><span>Breakfast is one tap, and it comes to the door.</span></button></li>
+    </ol>
+  </div>
+</section>
+
+<section class="screens" aria-labelledby="six">
+  <div class="head"><h2 id="six">Six screens, one window</h2><p>The frame never moves. What changes is the light outside, and the app takes its colours from it.</p></div>
+  <ul tabindex="0" aria-label="The six screens and the lock screen">
+    <li><img loading="lazy" width="824" height="1834" src="img/1-night.webp" alt="Friday 17 September in a train window at sunset, Paris 19:15 to Venice 07:32, a button to choose a berth from 89 euros"><p>Choose the night</p></li>
+    <li><img loading="lazy" width="824" height="1834" src="img/2-berth.webp" alt="The carriage from the platform at dusk with window 6 lit, upper berth 89 euros, lower berth 109 euros"><p>Choose the berth</p></li>
+    <li><img loading="lazy" width="824" height="1834" src="img/3-window.webp" alt="The window under way at 20:02, passing Joigny at 164 kilometres an hour"><p>Under way</p></li>
+    <li><img loading="lazy" width="824" height="1834" src="img/5-blind.webp" alt="The blind is down, the screen is almost dark and says the blind goes up at 07:04"><p>Asleep</p></li>
+    <li><img loading="lazy" width="824" height="1834" src="img/lock.webp" alt="Lock screen at 02:10 with a card: past Brig, moonlight on the Alps, Italy in half an hour"><p>On the lock screen</p></li>
+    <li><img loading="lazy" width="824" height="1834" src="img/4-border.webp" alt="A band of light crosses the window between Switzerland and Italy, three stamps on the ticket"><p>At the border</p></li>
+    <li><img loading="lazy" width="824" height="1834" src="img/6-morning.webp" alt="Morning at 07:24 over the Venice lagoon with a breakfast tray and platform 4"><p>Morning</p></li>
+  </ul>
+</section>
+
+<section class="end">
+  <h2>Tap through it yourself</h2>
+  <p>The prototype opens in the browser and needs no account.</p>
+  <p class="acts"><a class="main" href="https://www.figma.com/proto/XLNkqhF5WfYhlftHhJyu2f?node-id=5-2&amp;starting-point-node-id=5-2&amp;scaling=scale-down&amp;hide-ui=1">Open the prototype</a><a href="https://www.figma.com/design/XLNkqhF5WfYhlftHhJyu2f">See the Figma file</a></p>
+  <p class="fine">Rideau is a design concept: the railway, the timetable and the prices are invented, and there is no app to install. The photographs were made with AI tools. Typeface: Sofia Sans.</p>
+</section>
+</main>
+<script src="js/site.js"></script>
+</body>
+</html>
